@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cat Clicker Super Deluxe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg-canvas"></canvas>
+
+<div class="game-container">
+    <h1 id="game-title">🐱 Cat Clicker Super Deluxe!</h1>
+    
+    <div class="score-panel">
+        <p>Clicks: <span id="click-count">0</span></p>
+        <p>Clicks/sec: <span id="cps">0</span></p>
+    </div>
+
+    <input type="text" id="game-name-input" placeholder="Name your bakery/game area">
+    <button id="change-name-btn">Change Name</button>
+
+    <button id="click-btn" class="main-btn">Click the Cat!</button>
+
+    <div class="upgrades">
+        <h2>Upgrades</h2>
+        <div id="upgrade-list"></div>
+    </div>
+</div>
+
+<!-- Secret Admin Menu -->
+<div id="admin-menu">
+    <h2>Admin Menu</h2>
+    <button id="add-points-btn">Add 1000 Clicks</button>
+    <button id="max-upgrades-btn">Max All Upgrades</button>
+    <button id="unlock-all-btn">Unlock All Upgrades</button>
+    <button id="spawn-rare-btn">Spawn Rare Cat Event</button>
+    <button id="reset-game-btn">Reset Game</button>
+    <button id="x2-multiplier-btn">Double Click Power</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
